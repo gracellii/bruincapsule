@@ -447,7 +447,7 @@ export default function MapPage() {
         padding: "10px 18px", borderRadius: 999, border: "1px solid rgba(255,255,255,0.08)",
         zIndex: 100
       }}>
-        <span style={{ fontFamily: "'Space Grotesk',sans-serif", color: "#fff", fontWeight: 700, fontSize: 15 }}>📍 TimeCapsule</span>
+        <span style={{ fontFamily: "'Space Grotesk',sans-serif", color: "#fff", fontWeight: 700, fontSize: 15 }}>📍 BruinCapsule</span>
         {user ? (
           <>
             <div style={{ width: 1, height: 16, background: "rgba(255,255,255,0.15)" }} />
